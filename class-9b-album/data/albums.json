@@ -1,0 +1,67 @@
+{
+  "albums": [
+    {
+      "id": "1-klass",
+      "title": "1 класс",
+      "description": "Самое начало — первые фото нашего класса",
+      "photos": []
+    },
+    {
+      "id": "2-klass",
+      "title": "2 класс",
+      "description": "",
+      "photos": []
+    },
+    {
+      "id": "3-klass",
+      "title": "3 класс",
+      "description": "",
+      "photos": []
+    },
+    {
+      "id": "4-klass",
+      "title": "4 класс",
+      "description": "",
+      "photos": []
+    },
+    {
+      "id": "5-klass",
+      "title": "5 класс",
+      "description": "",
+      "photos": []
+    },
+    {
+      "id": "6-klass",
+      "title": "6 класс",
+      "description": "",
+      "photos": []
+    },
+    {
+      "id": "7-klass",
+      "title": "7 класс",
+      "description": "",
+      "photos": []
+    },
+    {
+      "id": "8-klass",
+      "title": "8 класс",
+      "description": "",
+      "photos": []
+    },
+    {
+      "id": "9-klass",
+      "title": "9 класс",
+      "description": "Выпускной год — самые свежие воспоминания",
+      "photos": [
+        "DSCN6679.JPG",
+        "DSCN6680.JPG",
+        "DSCN6681.JPG",
+        "DSCN6682.JPG",
+        "DSCN6683.JPG",
+        "DSCN6684.JPG",
+        "DSCN6685.JPG",
+        "DSCN6686.JPG"
+      ]
+    }
+  ]
+}
